@@ -3,7 +3,7 @@
     <fileDesc>
       <titleStmt>
         <title>
-            <title xml:lang="ta">Cilappatikāram</title> Kaṉāttiṟam Uraitta Kātai.
+            <title xml:lang="ta">Cilappatikāram</title> Kaṉāttiṟam Uraitta Kātai <num>9</num>.
             <persName xml:lang="ta">Iḷaṅkō</persName>
         </title>  
         <editor role="translator">Neela Bhaskar</editor>          
@@ -208,7 +208,8 @@
     </div>
   </body>
 </text>
-<standOff type="wordsplit" corresp="#cila9"><interp type="alignment" select="0">4ML14MG73MG96MG38MG14MG13MG108MG37MG6MR15MG44MG25MG24MG44MG16MG30MG36MG10MG3MG40MG44MG54MG44MG8MG53ML67MG12M2G8MG16M2G9M2G76MG65MG43MG16MG12MG53MG11MG24MG13MG3MG13MG60MG94MG30MG16MG5MG6MG32MG17MG4MG8M2G5MG3M2G23MG27MG13MG22ML24MG15MG63MG8ML39MG12MG53MG38MG44MG15MG3MG16MG59MG14MG5MG52MG32MG36MG22MG19ML21MG51MG39ML18MG5MG3MG2MG13MG62M,2306MG265MG</interp>
+<standOff xmlns="http://www.tei-c.org/ns/1.0" type="wordsplit" corresp="#cila9">
+<interp type="alignment" select="0">4ML14MG73MG96MG38MG14MG13MG108MG37MG6MR15MG44MG25MG24MG44MG16MG30MG36MG10MG3MG40MG44MG54MG44MG8MG53ML67MG12M2G8MG16M2G9M2G76MG65MG43MG16MG12MG53MG11MG24MG13MG3MG13MG60MG94MG30MG16MG5MG6MG32MG17MG4MG8M2G5MG3M2G23MG27MG13MG22ML24MG15MG63MG8ML39MG12MG53MG38MG44MG15MG3MG16MG59MG14MG5MG52MG32MG58MG19ML21MG51MG39ML18MG5MG3MG2MG13MG62M,2571MG</interp>
 <entry>
 <form>akal</form>
 <def>widen</def>
@@ -338,8 +339,6 @@
 <entry>
 <form>ōr</form>
 <def>one</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>kōlam</form>
@@ -384,14 +383,10 @@
 <entry>
 <form>mēl</form>
 <def>upon</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>ōr</form>
 <def>one</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>nāḷ</form>
@@ -514,8 +509,6 @@
 <form>mēl</form>
 <def>upon</def>
 <form type="sandhi">mēṟ</form>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>paṭātaṉa</form>
@@ -774,7 +767,7 @@
 </gramGrp>
 </entry>
 <entry>
-<form>em</form>
+<form>em<c type="geminated">m</c></form>
 <def>our</def>
 <gramGrp>
   <gram type="role">plural</gram>
@@ -783,7 +776,7 @@
 </gramGrp>
 </entry>
 <entry>
-<form><c type="geminated">m</c>uṟu</form>
+<form>uṟu</form>
 <def>have</def>
 <gramGrp>
   <gram type="role">verbal root</gram>
@@ -820,8 +813,6 @@
 <entry>
 <form><c type="glide">y</c>ōr</form>
 <def>one</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>pācaṇṭa<c type="uncertain">m</c><c type="geminated">c</c></form>
@@ -876,8 +867,6 @@
 <entry>
 <form><c type="glide">y</c>ōr</form>
 <def>one</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>iḷam</form>
@@ -961,17 +950,16 @@
 </gramGrp>
 </entry>
 <entry>
-<form>poy</form>
+<form>poy<c type="geminated">y</c></form>
 <def>lie</def>
 <gramGrp>
   <gram type="role">root noun</gram>
 </gramGrp>
 </entry>
 <entry>
-<form><c type="geminated">y</c>urai-<c type="glide">y</c>ē</form>
+<form>urai-<c type="glide">y</c>ē</form>
 <def>word</def>
 <form type="simple">urai</form>
-<form type="sandhi"><c type="geminated">y</c>urai</form>
 <gramGrp>
   <gram type="role">root noun</gram>
 </gramGrp>
@@ -1117,8 +1105,6 @@
 <form>āṅk<c type="elided">u</c></form>
 <def>there</def>
 <form type="sandhi">āṅk</form>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>iṭu</form>
@@ -1245,8 +1231,6 @@
 <entry>
 <form>a<c type="geminated">c</c></form>
 <def>that</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>cāttaṉ</form>
@@ -1330,8 +1314,6 @@
 <entry>
 <form>a<c type="geminated">k</c></form>
 <def>that</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>kuḻavi</form>
@@ -1350,8 +1332,6 @@
 <entry>
 <form>ōr</form>
 <def>one</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>kuyil</form>
@@ -1461,8 +1441,6 @@
 <entry>
 <form>a<c type="geminated">t</c></form>
 <def>that</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>taiyalāḷ</form>
@@ -1493,8 +1471,6 @@
 <entry>
 <form>piṉ</form>
 <def>after</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>māṇi</form>
@@ -1987,8 +1963,6 @@
 <entry>
 <form>mēl</form>
 <def>upon</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>iṭṭu<c type="geminated">k</c></form>
@@ -2279,8 +2253,6 @@
 <entry>
 <form>ōr</form>
 <def>one</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>perum</form>
@@ -2336,7 +2308,9 @@
 <form>oru</form>
 <def>one</def>
 <gramGrp>
-<gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
 </entry>
 <entry>
 <form>vārttai</form>
@@ -2407,8 +2381,6 @@
 <entry>
 <form>mēl</form>
 <def>upon</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>kōvalaṟk<c type="elided">u</c></form>
@@ -2431,8 +2403,6 @@
 <entry>
 <form>ōr</form>
 <def>one</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>tīṅk<c type="elided">u</c></form>
@@ -2470,8 +2440,6 @@
 <entry>
 <form>muṉṉar</form>
 <def>before</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>yāṉ</form>
@@ -2750,7 +2718,9 @@
 <form>oru</form>
 <def>one</def>
 <gramGrp>
-<gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
 </entry>
 <entry>
 <form>nōṉpu</form>
@@ -3059,7 +3029,9 @@
 <form>oru</form>
 <def>one</def>
 <gramGrp>
-<gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
 </entry>
 <entry>
 <form>nāḷ</form>
@@ -3102,8 +3074,6 @@
 <entry>
 <form>a<c type="geminated">v</c></form>
 <def>that</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form><c type="glide">v</c>āy</form>
@@ -3155,8 +3125,6 @@
 <form>piṉṉar-ē</form>
 <def>after</def>
 <form type="simple">piṉṉar</form>
-<gramGrp>
-</gramGrp>
 <gramGrp type="particle"><m type="enclitic">ē</m></gramGrp>
 </entry>
 <entry>
@@ -3235,8 +3203,6 @@
 <entry>
 <form>ōr</form>
 <def>one</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>kūṟṟ<c type="elided">u</c></form>
@@ -3430,7 +3396,6 @@
 <entry>
 <form>tolainta</form>
 <def>lost</def>
-<form type="sandhi">tolaintai</form>
 <gramGrp>
   <gram type="role">peyareccam</gram>
   <gram type="role">perfective aspect</gram>
@@ -3439,7 +3404,6 @@
 <entry>
 <form>ilampāṭu</form>
 <def>poverty</def>
-<form type="sandhi">lampāṭu</form>
 <gramGrp>
   <gram type="role">noun</gram>
 </gramGrp>
@@ -3573,8 +3537,6 @@
 <entry>
 <form>i<c type="geminated">c</c></form>
 <def>this-</def>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>cilampu</form>
@@ -3702,8 +3664,6 @@
 <form>iṅk<c type="elided">u</c></form>
 <def>here</def>
 <form type="sandhi">iṅk</form>
-<gramGrp>
-</gramGrp>
 </entry>
 <entry>
 <form>ēṭ<c type="elided">u</c></form>
@@ -3828,7 +3788,6 @@
 <entry>
 <form>muṉ</form>
 <def>before</def>
-<gramGrp>
-</gramGrp>
-</entry></standOff>
+</entry>
+</standOff>
 </TEI>
