@@ -3,7 +3,7 @@
     <fileDesc>
       <titleStmt>
         <title>
-            <title xml:lang="ta">Cilappatikāram</title> <num>Nāṭukāṇ Kātai</num>.
+            <title xml:lang="ta">Cilappatikāram Nāṭukāṇ Kātai</title> <num>10</num>.
             <persName xml:lang="ta">Iḷaṅkō</persName>
         </title> 
         <editor role="translator">Neela Bhaskar</editor>     
@@ -261,7 +261,8 @@
 <l>kavunti yiṭṭatu tavantaru cāpam</l>
 <l>kaṭṭiya tātaliṟ paṭṭatai yaṟiyār</l>
 <l>kuṟunari neṭuṅkuraṟ kūviḷi kēṭṭu</l>
-<l>naṟumalark kōtaiyu nampiyu naṭuṅkineṟiyi ṉīṅkiyōr nīrala kūṟiṉum</l>
+<l>naṟumalark kōtaiyu nampiyu naṭuṅki</l>
+<l>neṟiyi ṉīṅkiyōr nīrala kūṟiṉum</l>
 <l>aṟiyā maiyeṉ ṟaṟiyal vēṇṭum</l>
 <l>ceytavat tīrnun tirumuṉ piḻaittōrk</l>
 <l>kuytik kāla muraiyī rōveṉa</l>
@@ -504,7 +505,9 @@
 <l>Saying, ‘Kāvunti of very great superiority! Look!</l>
 <l>The strong Karma that feeds [one’s destiny]</l>
 <l>Will not be destroyed when one says ‘be destroyed!’</l>
-<l>Like a seed that has been placed, when it sticks,Confronting [you], Reaching [you], it is impossible</l>
+<l>Like a seed that has been placed, when it sticks,</l>
+<l>Confronting [you],</l>
+<l>Reaching [you], it is impossible</l>
 <l>To even eradicate. Like a fire that is placed</l>
 <l>In a long open space [exposed to] fast winds,</l>
 <l>The living beings will not stay together with the body.</l>
@@ -586,13 +589,15 @@
 <l>After enduring the pain of affliction [for] twelve moons,</l>
 <l>May they obtain their previous forms in this way’.</l>
 <l>Having released the curse, mother Kāvunti of the great excellence of penance,</l>
-<l>the wife [Kaṇṇaki] and the husband, entered with desireThe outskirts of [the city of] the rooster [Uṟaiyūr]</l>
+<l>the wife [Kaṇṇaki] and the husband, entered with desire</l>
+<l>The outskirts of [the city of] the rooster [Uṟaiyūr]</l>
 <l>that ruined in a previous battle the elephant with winnow[-like] ears.</l>
       </lg>
     </div>
   </body>
 </text>
-<standOff type="wordsplit" corresp="#cila10"><interp type="alignment" select="0">63ML49MG6MG7MG7MG15MG51ML8ML18MG72MG9MG94MG22MG5MR4MG5MG83M2G94MGMR15MG25MG11MR13MG13MG62MG15MG4ML43ML8MG30MG56MG94ML10MG31MG39MG6MG65MG16MG5MG11MG7MR8ML3MG8MG9ML5MG12ML9M2G13MG27MG8MG6M2G7MG16MG29M2G12MG25MG18MG12MG30MG27MG4MG22MG24MG4MG21MG7MG3MG3MG4MG14MG13MG14MG12MG47MG35MG38MG10ML2MG88M2G10MG6ML53MG20MG19MR71MG63MG2ML11MG6MG3ML5MG53ML43MG12MG42MG45MG5MG95MG20ML9MG47MG55MG7MG6MG49MGMR4M2G8MG14MG29MG12MG7MG8MG7MG26MG40MG16MG3MG17MG17MG24MG37MG10MG47MG18MG31MG32M2G87MG30MG16MG5MG10MG8MG4MG8MG6MG10MG14MG53MG34MG13ML4MG14MG13M2G6MG7MR7MG7MG5MG7MG5MG7MG60MG21MG62MG78MG9MG16MG9MG7MG27MG20MG6MG11MG34ML53MG19MG10MG97MG60M2G63MG10MG21MG4MR8MG127MG42MR20MG49MG16MG6MG27MG6MG17M2G132MG10MG49MG16MG41MG14MG12MR8MG87M2G5MG81MG7MG8MG71MG10MG35MG21MG15ML26MG4ML10MG35MG43MR160ML41MG13MG85MG24MR14MG14MG17MG49MR33MG7MG16MG11MG5MG37MG22MG46MG35MG5MG30MG19MG5MG8MG54MG30MG14MG10MG38MG3MG27MG33MG3MG10ML3MR32MG3MG9MG27MG79MG9MG2ML7MG4MG16MG46MG37MG32MG6MG11MG14MG3MG11M2G5MG86MR46MG18M2G5M2G5MG124MG40MG65MG2MR5MG2MR14ML18MG14MG44MG17MG16ML3MG9MG88MG12MG41MG7MG10MG17MR7MR40MG2M,3710MG3763M</interp>
+<standOff xmlns="http://www.tei-c.org/ns/1.0" type="wordsplit" corresp="#cila10">
+<interp type="alignment" select="0">63ML49MG6MG7MG7MG15MG51ML8ML18MG72MG9MG94MG22MG5MR4MG5MG83M2G94MGMR15MG25MG11MR13MG13MG62MG15MG4ML43ML8MG30MG56MG94ML10MG31MG39MG6MG65MG16MG5MG11MG7MR8ML3MG8MG9ML5MG12ML9M2G13MG27MG8MG6M2G7MG16MG29M2G12MG25MG18MG12MG30MG27MG4MG22MG24MG4MG21MG7MG3MG3MG4MG14MG13MG14MG12MG47MG35MG38MG10ML2MG88M2G10MG6ML53MG20MG19MR71MG63MG2ML11MG6MG3ML5MG53ML43MG12MG42MG45MG5MG95MG20ML9MG47MG55MG7MG6MG49MGMR4M2G8MG14MG29MG12MG7MG8MG7MG26MG40MG16MG3MG17MG17MG24MG37MG10MG47MG18MG31MG32M2G87MG30MG16MG5MG10MG8MG4MG8MG6MG10MG14MG53MG34MG13ML4MG14MG13M2G6MG7MR7MG7MG5MG7MG5MG7MG60MG21MG62MG78MG9MG16MG9MG7MG27MG20MG6MG11MG34ML53MG19MG10MG97MG60M2G63MG10MG21MG4MR8MG127MG43ML19MG49MG16MG6MG27MG6MG17M2G132MG10MG49MG16MG41MG14MG13ML7MG87M2G5MG81MG7MG8MG71MG10MG35MG21MG15ML26MG4ML10MG35MG44ML159ML41MG13MG85MG25ML13MG14MG17MG50ML32MG7MG16MG11MG5MG37MG22MG46MG35MG5MG30MG19MG5MG8MG54MG30MG14MG10MG38MG3MG27MG33MG3MG10ML3MR32MG3MG9MG27MG79MG9MG2ML7MG4MG16MG46MG37MG32MG6MG11MG14MG3MG11M2G5MG86MR46MG18M2G5M2G5MG124MG40MG65MG2MR5MG2MR14ML18MG14MG44MG17MG16ML3MG9MG88MG12MG41MG7MG10MG18ML7ML39MG2M,3710MG3763M</interp>
 <entry>
 <form>vāṉ</form>
 <def>sky</def>
@@ -1017,7 +1022,8 @@
 <form type="sandhi"><c type="glide">y</c>aint</form>
 <gramGrp>
   <gram type="role">noun</gram>
-<gram type="role">numeral</gram></gramGrp>
+  <gram type="role">numeral</gram>
+</gramGrp>
 </entry>
 <entry>
 <form>ōṅkiya</form>
@@ -1266,7 +1272,9 @@
 <def>five</def>
 <gramGrp>
   <gram type="role">noun</gram>
-<gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
 </entry>
 <entry>
 <form>vakai</form>
@@ -2157,16 +2165,16 @@
 </gramGrp>
 </entry>
 <entry>
-<form>muḷ</form>
+<form>muḷ<c type="geminated">ḷ</c></form>
 <def>thorn</def>
 <gramGrp>
   <gram type="role">noun</gram>
 </gramGrp>
 </entry>
 <entry>
-<form><c type="geminated">ḷ</c>eyiṟ<c type="elided">u</c></form>
+<form>eyiṟ<c type="elided">u</c></form>
 <def>tooth</def>
-<form type="sandhi"><c type="geminated">ḷ</c>eyiṟ</form>
+<form type="sandhi">eyiṟ</form>
 <gramGrp>
   <gram type="role">noun</gram>
 </gramGrp>
@@ -2225,7 +2233,8 @@
 <form type="sandhi">āṟ</form>
 <gramGrp>
   <gram type="role">noun</gram>
-<gram type="role">numeral</gram></gramGrp>
+  <gram type="role">numeral</gram>
+</gramGrp>
 </entry>
 <entry>
 <form>aim</form>
@@ -2241,7 +2250,7 @@
 </gramGrp>
 </entry>
 <entry>
-<form>nam</form>
+<form>nam<c type="geminated">m</c></form>
 <def>our</def>
 <gramGrp>
   <gram type="role">plural</gram>
@@ -2250,7 +2259,7 @@
 </gramGrp>
 </entry>
 <entry>
-<form><c type="geminated">m</c>akaṉ</form>
+<form>akaṉ</form>
 <def>inside</def>
 <gramGrp>
   <gram type="role">noun</gram>
@@ -2498,12 +2507,14 @@
 </gramGrp>
 </entry>
 <entry>
-<form>eṉ<c type="geminated">ṉ</c>-ō<c type="glide">v</c></form>
+<form>eṉ<c type="geminated">ṉ</c>-ō</form>
 <def>what</def>
-<form type="sandhi">eṉ<c type="geminated">ṉ</c>ō<c type="glide">v</c></form>
+<form type="simple">eṉ</form>
+<form type="sandhi">eṉ<c type="geminated">ṉ</c></form>
+<gramGrp type="particle"><m type="enclitic">ō</m></gramGrp>
 </entry>
 <entry>
-<form>uṟukaṇ</form>
+<form><c type="glide">v</c>uṟukaṇ</form>
 <def>affliction</def>
 <gramGrp>
   <gram type="role">noun</gram>
@@ -6914,7 +6925,11 @@
 <entry>
 <form>oru</form>
 <def>one</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>nāḷ</form>
 <def>day</def>
@@ -7043,7 +7058,11 @@
 <entry>
 <form>oru</form>
 <def>one</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>ciṟai<c type="geminated">p</c></form>
 <def>side</def>
@@ -8431,12 +8450,20 @@
 <entry>
 <form>oru</form>
 <def>one</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>mūṉṟ<c type="elided">u</c></form>
 <def>three</def>
 <form type="sandhi">mūṉṟ</form>
-<gramGrp><gram type="role">noun</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">noun</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>avittōṉ</form>
 <def>extuingish-he</def>
@@ -8546,7 +8573,8 @@
 <def>eight</def>
 <gramGrp>
   <gram type="role">noun</gram>
-<gram type="role">numeral</gram></gramGrp>
+  <gram type="role">numeral</gram>
+</gramGrp>
 </entry>
 <entry>
 <form>nāmam</form>
@@ -8806,7 +8834,11 @@
 <entry>
 <form>iru</form>
 <def>two</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>kai-<c type="glide">y</c>um</form>
 <def>hand</def>
@@ -8826,7 +8858,11 @@
 <entry>
 <form><c type="glide">y</c>oru</form>
 <def>one</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>vaḻi<c type="geminated">k</c></form>
 <def>way</def>
@@ -9137,7 +9173,11 @@
 <entry>
 <form>oru</form>
 <def>one</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>muḻu</form>
 <def>whole</def>
@@ -10444,7 +10484,11 @@
 <entry>
 <form><c type="glide">y</c>oru</form>
 <def>one</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>puṭai</form>
 <def>beating</def>
@@ -10703,5 +10747,6 @@
   <gram type="role">oblique</gram>
   <gram type="role">first person</gram>
 </gramGrp>
-</entry></standOff>
+</entry>
+</standOff>
 </TEI>
