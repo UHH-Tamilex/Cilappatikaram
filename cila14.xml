@@ -3,7 +3,7 @@
     <fileDesc>
       <titleStmt>
         <title>
-            <title xml:lang="ta">Cilappatikāram. Ūrkāṇ Kātai.</title>
+            <title xml:lang="ta">Cilappatikāram. Ūrkāṇ Kātai.</title> <num>14</num>
             <persName xml:lang="ta">Iḷaṅkō</persName>
         </title>  
         <editor role="translator">Neela Bhaskar</editor>                     
@@ -472,7 +472,7 @@
     </div>
   </body>
 </text>
-<standOff type="wordsplit" corresp="#cila14">
+<standOff xmlns="http://www.tei-c.org/ns/1.0" type="wordsplit" corresp="#cila14">
 <interp type="alignment" select="0">16MG19MG21MG12MG105MG38MG12MG7MG14ML6MG31MG25MG5MG27MG7MG28MG24MG87MG11ML60MG70MG3ML29MG31M2G11MG5MG64MG31MG3MG12ML21MG20MG6MG26MG28MG8MG10MG49MG22MG16MG6MG6ML13MG28MG5MG23MG11MG6MG11MG67MG14MG3MG27M2G44MG64ML29MG4MG7ML7M2G7MG14MG14ML88MG27MG25M2G28MG13MG10MG47M2G9MG22MG13MG3MG5MG89MR81MG11MG3MG20MG15MG12MG17MG76MG92MG20MG17MG17MG8MG111ML7MG9MG14MG11MG6MG3MG16MR53MG5MG3MG6MG8MG116MG59MG57MG13MG72MR18ML8MG4ML38MG16MG50MG8ML11MG2ML6MG32ML26MG30MG6MG6MG2MG10MG17MG25MG7MG6MG7MG16MG8MG43ML46M2GMG4MG34MG8MG91MG11MG5MG58MG17MG3MR151MG9MG15MG29MG17MG11MG9MG14MG145MG18MG25MG10MG3MG4MG18MG28MG36MR27MG20MG6MG12ML23MG43MG23MG59MG39MG27MG60MG6MG7MG7M2G16MG7MG32MG9MG17MG23MG27MG27MG20MG19MG18ML3MG37MG8M2G2ML31MG5MG25MG13M2G12MG16MG47MG6MG19MG5MG24MG7MG40MG9MG8MG2ML15MG17MG15MG19MG12MG18MG14MG6MG6MG14MG6MG6MG16MG14MG8MG7MG15MG3ML14MG9MG6MG18MG10MG8MG15MG13MG51MG7MG5MG10MG7MG7MG2MR74MG7MG3ML4MG2MG17MG22MG10MGMR5MG8MG9MG31MG7MG18MG6MG6MG19MG5MG7ML5MG6MG9MG5MG47MR16MG8MG2ML5MG8MGMR5MG31MG14MG33MG7MG10MG8MG19MG28MG18ML8MG34MG79MG12MG17MR14MG8MG2ML6MGMR14MG23MG35MG60MG20MG41MG28MG7MG11MG11MG9MG9MG3ML4M2G15MG81MG38MG2M,6728M</interp>
 <entry>
 <form>puṟam</form>
@@ -547,16 +547,16 @@
 <gramGrp type="particle"><m type="enclitic">um</m></gramGrp>
 </entry>
 <entry>
-<form>puḷ</form>
+<form>puḷ<c type="geminated">ḷ</c></form>
 <def>bird</def>
 <gramGrp>
   <gram type="role">noun</gram>
 </gramGrp>
 </entry>
 <entry>
-<form><c type="geminated">ḷ</c>eḻunt<c type="elided">u</c></form>
+<form>eḻunt<c type="elided">u</c></form>
 <def>risen</def>
-<form type="sandhi"><c type="geminated">ḷ</c>eḻunt</form>
+<form type="sandhi">eḻunt</form>
 <gramGrp>
   <gram type="role">absolutive</gram>
 </gramGrp>
@@ -1953,7 +1953,11 @@
 <entry>
 <form>oru</form>
 <def>one</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>taṉi</form>
 <def>solitude</def>
@@ -3111,7 +3115,11 @@
 <form>āyiram</form>
 <def>thousand</def>
 <form type="sandhi">āyiraṅ</form>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>kaṇṇōṉ</form>
 <def>eye-he</def>
@@ -6368,7 +6376,11 @@
 <entry>
 <form><c type="glide">v</c>iru</form>
 <def>two</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>tiṟattu</form>
 <def>constituents</def>
@@ -6477,7 +6489,11 @@
 <entry>
 <form>nāl</form>
 <def>four</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>vakai</form>
 <def>type</def>
@@ -6512,7 +6528,11 @@
 <entry>
 <form>ēḻ</form>
 <def>seven</def>
-<gramGrp><gram type="role">noun</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">noun</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>vakai</form>
 <def>type</def>
@@ -6668,7 +6688,11 @@
 <entry>
 <form>nāl</form>
 <def>four</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>vēṟu</form>
 <def>different</def>
@@ -6710,7 +6734,8 @@
 <def>eight</def>
 <gramGrp>
   <gram type="role">noun</gram>
-<gram type="role">numeral</gram></gramGrp>
+  <gram type="role">numeral</gram>
+</gramGrp>
 </entry>
 <entry>
 <form>kaṭai</form>
@@ -6738,7 +6763,11 @@
 <entry>
 <form>eṇ</form>
 <def>eight</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>kaḻañc<c type="elided">u</c>-um</form>
 <def>Kaḻañcu measure</def>
@@ -7061,11 +7090,19 @@
 <entry>
 <form>eṇ</form>
 <def>eight</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form><c type="geminated">ṇ</c>eṇ</form>
 <def>eight</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>kalaiyōr</form>
 <def>art-they</def>
@@ -7682,7 +7719,11 @@
 <entry>
 <form>nāl</form>
 <def>four</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>vakai</form>
 <def>manner</def>
@@ -7968,7 +8009,6 @@
 <form type="simple">uruva</form>
 <gramGrp>
   <gram type="role">pronominalised noun</gram>
-
   <gram type="role">neuter plural</gram>
 </gramGrp>
 <gramGrp type="particle"><m type="enclitic">um</m></gramGrp>
@@ -8001,7 +8041,11 @@
 <entry>
 <form>iru</form>
 <def>two</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>vēṟ<c type="elided">u</c></form>
 <def>different</def>
@@ -8616,7 +8660,11 @@
 <form>nūṟ<c type="elided">u</c></form>
 <def>hundred</def>
 <form type="sandhi">ṉūṟ</form>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>aṭukkattu</form>
 <def>heap</def>
@@ -8830,7 +8878,11 @@
 <entry>
 <form>nāl</form>
 <def>four</def>
-<gramGrp><gram type="role">adjective</gram><gram type="role">numeral</gram></gramGrp></entry>
+<gramGrp>
+  <gram type="role">adjective</gram>
+  <gram type="role">numeral</gram>
+</gramGrp>
+</entry>
 <entry>
 <form>vēṟu</form>
 <def>different</def>
